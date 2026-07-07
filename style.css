@@ -8,7 +8,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    background-color: #eeea0c;
+    background-color: #b90606;
     font-family: Arial, sans-serif;
 }
 
@@ -17,7 +17,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #a5e70c;
+    background-color: #ffc609;
 }
 
 .cabecalho-link {
@@ -45,7 +45,7 @@ main h2 {
 }
 
 footer {
-    background-color: #a5e70c;
+    background-color: #1ebe09;
     padding: 15px 25px;
     color: #0b0b0b;
     text-align: center;
@@ -90,7 +90,7 @@ section {
     border-radius: 12px;
     box-shadow: 0 6px 12px rgba(16, 15, 15, 0.15);
     backface-visibility: hidden;
-    background-color: #afe6e7;
+    background-color: #f0b6b6;
     overflow: hidden;
     display: flex;
     flex-direction: column;
